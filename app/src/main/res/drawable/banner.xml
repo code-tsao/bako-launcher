@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp"
+    android:height="90dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path android:pathData="M0,0H320V180H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="180"
+                android:endX="320"
+                android:endY="0"
+                android:startColor="#0D1735"
+                android:endColor="#394C83" />
+        </aapt:attr>
+    </path>
+    <group
+        android:translateX="34"
+        android:translateY="48"
+        android:scaleX="0.875"
+        android:scaleY="0.875">
+        <path
+            android:fillColor="#FFCC91"
+            android:pathData="M48,5a16,16 0,1 1,0 32a16,16 0,1 1,0 -32" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M5,31Q5,25 11,28L45,45V90L10,72Q5,69 5,64Z" />
+        <path
+            android:fillColor="#B4D8FF"
+            android:pathData="M91,31Q91,25 85,28L51,45V90L86,72Q91,69 91,64Z" />
+    </group>
+    <group android:translateX="134" android:translateY="58">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M2,9H21C40,9 41,27 32,31C44,35 41,55 22,55H2Z M12,17V28H21C29,28 29,17 21,17Z M12,35V47H22C31,47 31,35 22,35Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M68,21H77V55H68V51C60,61 42,56 42,38C42,20 59,15 68,25Z M60,28C49,28 49,48 60,48C71,48 71,28 60,28Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M84,7H94V34L105,21H117L103,36L117,55H105L94,40V55H84Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M134,20C157,20 157,56 134,56C111,56 111,20 134,20Z M134,28C123,28 123,48 134,48C145,48 145,28 134,28Z" />
+    </group>
+</vector>

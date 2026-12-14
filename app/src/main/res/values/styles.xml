@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Bako Launcher</string>
+    <style name="Shell" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#080F1C</item>
+        <item name="android:colorAccent">#78DED9</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowContentTransitions">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>
